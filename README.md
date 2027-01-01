@@ -6,7 +6,7 @@
 
 Building enterprise software, scalable backend systems, and AI-powered applications.
 
-[![GitHub](https://img.shields.io/badge/GitHub-emeermeer8057-181717?style=for-the-badge&logo=github)](https://github.com/emeermeer8057)
+[![GitHub](https://img.shields.io/badge/GitHub-emeermeer8057-181717?style=for-the-badge&logo=github)](https://github.com/syamilaamir)
 [![Location](https://img.shields.io/badge/Location-Srinagar%2C%20India-315A72?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-315A72?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aamirshowkatmir@gmail.com)
 
