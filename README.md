@@ -111,14 +111,14 @@ Areas of work include:
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=emeermeer8057&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emeermeer8057&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=syamilaamir&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syamilaamir&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
 <img width="95%" src="https://streak-stats.demolab.com?user=emeermeer8057&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=emeermeer8057&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=syamilaamir&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=emeermeer8057&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub profile trophies" />
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=syamilaamir&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub profile trophies" />
 
 </div>
 
@@ -128,9 +128,9 @@ The contribution snake is generated daily by the GitHub Actions workflow in this
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emeermeer8057/emeermeer8057/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/emeermeer8057/emeermeer8057/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/emeermeer8057/emeermeer8057/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syamilaamir/syamilaamir/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syamilaamir/syamilaamir/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/syamilaamir/syamilaamir/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
 
